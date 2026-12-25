@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘도정연 FAN CHANNEL</title>
+<style>
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#fff;color:#111;font-family:system-ui,sans-serif;text-align:center}
+h1{margin:0;font-size:clamp(32px,8vw,72px);letter-spacing:-.02em}
+p{margin:0;color:#2F2A5E;font-weight:700;letter-spacing:.2em}
+</style>
+</head>
+<body>
+<h1>COMING SOON</h1>
+<p>2027.01.08</p>
+</body>
+</html>
